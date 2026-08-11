@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Shell(npx create-next-app@latest . --ts --tailwind --app --eslint --no-src-dir --import-alias \"@/*\" --use-npm)",
+      "Shell(npx create-next-app@latest deep-work-cafe-tmp --ts --tailwind --app --eslint --no-src-dir --import-alias @/* --use-npm)",
+      "Shell(xcopy:*)",
+      "Shell(powershell -Command \"Get-ChildItem -Path 'D:\\project\\deep-work-cafe-tmp' -Exclude '.git' | Copy-Item -Destination 'D:\\project\\deep-work-cafe' -Recurse -Force\")",
+      "powershell",
+      "Shell(npm:*)",
+      "Shell(mkdir:*)",
+      "Shell(rm:*)",
+      "Shell(dir:*)",
+      "Shell(cd D:\\project\\deep-work-cafe && rmdir /s /q node_modules 2>nul & del /f package-lock.json 2>nul & rmdir /s /q .next 2>nul & echo done)",
+      "Shell(git:*)"
+    ],
+    "deny": [],
+    "defaultMode": "default"
+  }
+}

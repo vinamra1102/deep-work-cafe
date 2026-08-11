@@ -119,15 +119,15 @@ export default function PomodoroPanel() {
       {/* Session dots */}
       <div className="mt-4 flex items-center justify-center gap-2 min-h-[24px]">
         {focusSessions === 0 ? (
-          <span className="text-xs text-white/40">No sessions yet</span>
+          <span style={{ fontSize: '12px', color: 'rgba(255,255,255,0.35)' }}>No sessions yet</span>
         ) : (
           <>
             {Array.from({ length: Math.min(focusSessions, 12) }).map(
               (_, i) => (
                 <span
                   key={i}
-                  className="w-2 h-2 rounded-full"
-                  style={{ backgroundColor: 'var(--caramel)' }}
+                  className="rounded-full"
+                  style={{ width: '8px', height: '8px', backgroundColor: 'var(--caramel)', opacity: 0.8 }}
                 />
               )
             )}

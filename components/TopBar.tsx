@@ -9,7 +9,7 @@ export default function TopBar() {
   const online = useOnlineCount();
 
   return (
-    <div className="fixed top-0 left-0 right-0 z-20 flex items-center justify-between px-6 py-4">
+    <div className="fixed top-0 left-0 right-0 z-20 flex items-center justify-between py-4" style={{ paddingLeft: '28px', paddingRight: '28px' }}>
       {/* Clock - left */}
       <div
         className="text-xl font-light tracking-wide"

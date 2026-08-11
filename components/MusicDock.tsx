@@ -10,30 +10,32 @@ export default function MusicDock() {
   return (
     <div className="w-full max-w-md mx-auto">
       {/* Music pill strip */}
-      <div className="glass-panel rounded-full px-4 py-3 flex items-center gap-4">
+      <div className="glass-panel rounded-full flex items-center gap-4" style={{ padding: '12px 20px' }}>
         {/* Spinning album disc */}
-        <div className="relative w-10 h-10 flex-shrink-0">
+        <div className="relative flex-shrink-0" style={{ width: '56px', height: '56px' }}>
           <div
-            className={`w-10 h-10 rounded-full border-2 border-white/20 ${
+            className={`rounded-full border-2 border-white/20 ${
               isPlaying ? 'animate-spin-slow' : ''
             }`}
             style={{
+              width: '56px',
+              height: '56px',
               background:
                 'conic-gradient(from 0deg, var(--espresso), var(--wood), var(--caramel), var(--espresso))',
             }}
           >
             <div className="absolute inset-0 flex items-center justify-center">
-              <div className="w-3 h-3 rounded-full bg-black/50" />
+              <div className="w-4 h-4 rounded-full bg-black/50" />
             </div>
           </div>
         </div>
 
         {/* Track info */}
         <div className="flex-1 min-w-0">
-          <p className="text-sm font-medium truncate" style={{ color: 'var(--cream)' }}>
+          <p className="truncate" style={{ color: 'var(--cream)', fontSize: '15px', fontWeight: 500 }}>
             Deep Focus
           </p>
-          <p className="text-xs text-white/50">Spotify · Café Vibes</p>
+          <p style={{ fontSize: '12px', color: 'rgba(255,255,255,0.5)' }}>Spotify · Café Vibes</p>
         </div>
 
         {/* Controls */}

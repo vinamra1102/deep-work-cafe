@@ -75,11 +75,11 @@ export default function PomodoroPanel() {
       </div>
 
       {/* Controls */}
-      <div className="flex items-center justify-between">
+      <div className="flex items-center justify-between" style={{ minHeight: '56px' }}>
         <button
           onClick={reset}
-          className="text-2xl transition-colors hover:text-white"
-          style={{ color: 'var(--cream)' }}
+          className="text-2xl transition-colors hover:text-white flex items-center justify-center"
+          style={{ color: 'var(--cream)', width: '56px', height: '56px' }}
           title="Reset (R)"
         >
           ↺
@@ -87,8 +87,10 @@ export default function PomodoroPanel() {
 
         <button
           onClick={togglePlay}
-          className="w-14 h-14 rounded-full flex items-center justify-center transition-all hover:scale-105"
+          className="rounded-full flex items-center justify-center transition-all hover:scale-105"
           style={{
+            width: '56px',
+            height: '56px',
             backgroundColor: MODES[mode].color,
             boxShadow: `0 0 20px ${MODES[mode].color}66`,
           }}

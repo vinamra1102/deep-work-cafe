@@ -22,9 +22,9 @@ export default function PomodoroPanel() {
   const modeKeys = Object.keys(MODES) as Mode[];
 
   return (
-    <div className="glass-panel rounded-2xl p-6 w-full max-w-md mx-auto">
+    <div className="glass-panel rounded-2xl p-6 w-full max-w-md mx-auto mobile-dock">
       {/* Mode tabs */}
-      <div className="flex gap-2 mb-4">
+      <div className="flex gap-2 mb-4 mobile-tabs">
         {modeKeys.map((key) => (
           <button
             key={key}
@@ -63,7 +63,7 @@ export default function PomodoroPanel() {
       {/* Timer */}
       <div className="text-center mb-6">
         <span
-          className="font-mono font-extralight"
+          className="font-mono font-extralight mobile-timer"
           style={{
             fontSize: '56px',
             color: 'var(--cream)',

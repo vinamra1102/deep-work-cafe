@@ -8,7 +8,7 @@ export default function MusicDock() {
   const [isPlaying, setIsPlaying] = useState(false);
 
   return (
-    <div className="w-full max-w-md mx-auto">
+    <div className="w-full max-w-md mx-auto mobile-dock">
       {/* Music pill strip */}
       <div className="glass-panel rounded-full flex items-center gap-4" style={{ padding: '12px 20px' }}>
         {/* Spinning album disc */}

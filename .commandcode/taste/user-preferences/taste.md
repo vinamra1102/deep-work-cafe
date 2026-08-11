@@ -1,0 +1,27 @@
+# User Preferences
+- Prefers Next.js 15 (App Router) + TypeScript for web projects. Confidence: 0.8
+- Uses Tailwind CSS v4 with CSS variables for theming. Confidence: 0.8
+- Uses Supabase for real-time features (presence, channels). Confidence: 0.7
+- Deploys to Vercel, manages repos via GitHub CLI (`gh`). Confidence: 0.8
+- Uses `@supabase/supabase-js` client library. Confidence: 0.7
+- Prefers `as const` assertions for TypeScript constant objects. Confidence: 0.8
+- Uses `@/` import alias for internal modules. Confidence: 0.9
+- Extracts shared values into `lib/constants.ts` with typed exports. Confidence: 0.8
+- Uses `'use client'` directive explicitly on interactive components. Confidence: 0.8
+- Prefers custom hooks for isolated concerns (e.g., `useTimer`, `useClock`, `useOnlineCount`). Confidence: 0.8
+- Stores TypeScript interfaces alongside the hooks that produce the data. Confidence: 0.7
+- Prefers CSS custom properties (`--var`) for color palettes over Tailwind config. Confidence: 0.8
+- Likes frosted-glass aesthetic: `backdrop-filter: blur()`, semi-transparent dark backgrounds, subtle borders. Confidence: 0.8
+- Respects `prefers-reduced-motion` by disabling animations. Confidence: 0.8
+- Prefers fixed-position overlays for HUD-style layouts over background images. Confidence: 0.7
+- Prefers clear separation: `app/` (pages), `components/`, `hooks/`, `lib/`, `public/`. Confidence: 0.9
+- One hook per file, one component per file. Confidence: 0.8
+- Uses conventional commit messages (`feat:`, `chore:`, `fix:`). Confidence: 0.9
+- Explicitly forbids co-author trailers — no `Co-Authored-By`, no "Generated with" lines in commits. Confidence: 0.95
+- Prefers incremental commits after each meaningful milestone rather than one big commit at the end. Confidence: 0.85
+- Creates GitHub repos via `gh repo create --public --source=. --remote=origin --push`. Confidence: 0.8
+- Deploys via `vercel --prod --yes`. Confidence: 0.8
+- Provides extremely detailed specifications with exact code snippets, file structure diagrams, and build order. Confidence: 0.85
+- Includes design tokens (hex colors, CSS values) directly in prompts. Confidence: 0.8
+- Expects final deliverable URLs (live URL + repo URL) reported back. Confidence: 0.9
+- References existing implementations as source material to port faithfully. Confidence: 0.7
